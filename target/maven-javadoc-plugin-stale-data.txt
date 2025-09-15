@@ -1,0 +1,42 @@
+-J-Duser.language=
+-J-Duser.country=
+@options
+@packages
+-encoding
+'UTF-8'
+-protected
+-source
+'22'
+-sourcepath
+'C:/Users/valen/OneDrive/Documentos/NetBeansProjects/ProyectoErrores_253311/src/main/java'
+-author
+-bottom
+'Copyright &#169; 2025. All rights reserved.'
+-charset
+'UTF-8'
+-d
+'C:/Users/valen/OneDrive/Documentos/NetBeansProjects/ProyectoErrores_253311/target/reports/apidocs'
+-docencoding
+'UTF-8'
+-doctitle
+'ProyectoErrores_253311 1.0-SNAPSHOT API'
+-use
+-version
+-windowtitle
+'ProyectoErrores_253311 1.0-SNAPSHOT API'
+com.mycompany.proyectoerrores_253311
+C:\Users\valen\OneDrive\Documentos\NetBeansProjects\ProyectoErrores_253311\src\main\java = 1757828426666
+C:\Users\valen\OneDrive\Documentos\NetBeansProjects\ProyectoErrores_253311\target\reports\apidocs\allclasses-index.html = 1757837290722
+C:\Users\valen\OneDrive\Documentos\NetBeansProjects\ProyectoErrores_253311\target\reports\apidocs\allpackages-index.html = 1757837290726
+C:\Users\valen\OneDrive\Documentos\NetBeansProjects\ProyectoErrores_253311\target\reports\apidocs\element-list = 1757837290642
+C:\Users\valen\OneDrive\Documentos\NetBeansProjects\ProyectoErrores_253311\target\reports\apidocs\help-doc.html = 1757837290752
+C:\Users\valen\OneDrive\Documentos\NetBeansProjects\ProyectoErrores_253311\target\reports\apidocs\index-all.html = 1757837290741
+C:\Users\valen\OneDrive\Documentos\NetBeansProjects\ProyectoErrores_253311\target\reports\apidocs\index.html = 1757837290747
+C:\Users\valen\OneDrive\Documentos\NetBeansProjects\ProyectoErrores_253311\target\reports\apidocs\member-search-index.js = 1757837290733
+C:\Users\valen\OneDrive\Documentos\NetBeansProjects\ProyectoErrores_253311\target\reports\apidocs\module-search-index.js = 1757837290728
+C:\Users\valen\OneDrive\Documentos\NetBeansProjects\ProyectoErrores_253311\target\reports\apidocs\overview-tree.html = 1757837290706
+C:\Users\valen\OneDrive\Documentos\NetBeansProjects\ProyectoErrores_253311\target\reports\apidocs\package-search-index.js = 1757837290730
+C:\Users\valen\OneDrive\Documentos\NetBeansProjects\ProyectoErrores_253311\target\reports\apidocs\search.html = 1757837290745
+C:\Users\valen\OneDrive\Documentos\NetBeansProjects\ProyectoErrores_253311\target\reports\apidocs\serialized-form.html = 1757837290688
+C:\Users\valen\OneDrive\Documentos\NetBeansProjects\ProyectoErrores_253311\target\reports\apidocs\tag-search-index.js = 1757837290734
+C:\Users\valen\OneDrive\Documentos\NetBeansProjects\ProyectoErrores_253311\target\reports\apidocs\type-search-index.js = 1757837290731
